@@ -1,59 +1,50 @@
 # MaplibreGl
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.5.
+Refs:
 
-## Development server
+1. https://github.com/maplibre/ngx-maplibre-gl
+2. https://docs.maptiler.com/angular/maplibre-gl-js/how-to-use-maplibre-gl-js/
+3. Install Dependencies
 
-To start a local development server, run:
+`npm i -D @maplibre/ngx-maplibre-gl maplibre-gl @types/maplibre-gl @types/geojson`
 
-```bash
-ng serve
+2. Open the tsconfig.json file and add the following options to the compilerOptions list:
+
+```
+"compilerOptions": {
+    ...
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "strictNullChecks": false,
+    "skipLibCheck": true,
+    ...
+}
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+3. Load the CSS of maplibre-gl. Add this in angular.json:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+"styles": [
+  ...,
+  "./node_modules/maplibre-gl/dist/maplibre-gl.css"
+],
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+4. (Optional) Add the following code to your styles.css file:
 
-```bash
-ng generate --help
 ```
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
 ```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.

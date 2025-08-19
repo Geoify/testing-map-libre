@@ -1,0 +1,22 @@
+<div class="map" #map></div>
+<div class="map-overlay top">
+  <div class="map-overlay-inner">
+    <h2>Significant earthquakes in 2015</h2>
+    <label #month id="month" for="slider"></label>
+    <input
+      #slider
+      id="slider"
+      type="range"
+      min="0"
+      max="11"
+      step="1"
+      value="0"
+    />
+  </div>
+  <div class="map-overlay-inner">
+    <div id="legend" class="legend">
+      <div class="bar"></div>
+      <div>Magnitude (m)</div>
+    </div>
+  </div>
+</div>
